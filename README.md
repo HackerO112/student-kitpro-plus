@@ -126,6 +126,22 @@ Requires **Node.js** and **Yarn**.
 
 ---
 
+---
+
+## 🆓 Free alternative to paid tools
+
+StudentKit Pro+ is free and browser-first. It replaces a stack of paid student subscriptions with ~40 private tools in one app:
+
+| Paid tool | What people pay for | Free alternative in StudentKit Pro+ |
+| :--- | :--- | :--- |
+| **Adobe Acrobat Pro** | Subscription for PDF editing, merging, compressing and signing | Free browser PDF merge, split, compress, organize, sign, stamp and convert tools |
+| **Smallpdf Pro** | Paid limits for PDF and image conversions | Free PDF and image tools that process files locally in the browser |
+| **CamScanner Pro** | Subscription for scanning and PDF creation | Free Images to PDF, passport photo, watermark and document tools |
+| **Quizlet Plus** | Subscription for flashcards and study modes | Free flashcards, notes, CGPA calculator, attendance and semester dashboard |
+| **Notion Plus** | Paid workspace for notes and planning | Free semester dashboard, notes, deadlines, timetable and Pomodoro timer |
+| **Forest** | Paid focus timer app | Free Pomodoro timer with focus streak tracking |
+| **remove.bg paid plans** | Paid credits for background removal | Free local background remover, image compressor and converter |
+
 ## 📄 License
 
 This project is **free and public** for students. Use it, share it, and build on it.
