@@ -1,26 +1,15 @@
-# 🎓 StudentKit Pro+
+<img src=".github/readme-cover.svg" width="100%" alt="StudentKit Pro+ — One place for coursework." />
 
-> **A free, open, browser-first toolkit for college students — ~40 tools in one place.**  
-> 🌐 **Live app:** https://student-kit-proplus.zite.so/
+[**Launch the toolkit ↗**](https://student-kit-proplus.zite.so/)　·　[Tool index](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
 
-<p align="center">
-  <a href="https://student-kit-proplus.zite.so/" target="_blank">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-student--kit--proplus.zite.so-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo" />
-  </a>
-  <img src="https://img.shields.io/badge/Tools-%7E40-blueviolet?style=for-the-badge&logo=tools&logoColor=white" alt="Tools" />
-  <img src="https://img.shields.io/badge/Price-FREE-brightgreen?style=for-the-badge&logo=money&logoColor=white" alt="Free" />
-  <img src="https://img.shields.io/badge/Privacy-Browser--Only-ef4444?style=for-the-badge&logo=shield&logoColor=white" alt="Privacy" />
-</p>
+# StudentKit Pro+
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/ZiteJS-AI-8B5CF6?style=for-the-badge&logo=node-js&logoColor=white" alt="ZiteJS" />
-  <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube API" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini API" />
-</p>
+Choose a tool by task. Work with text or code, prepare a practical file, then use the image and PDF utilities to get it ready for submission.
+
+> **Moving to Android?**  
+> The [Android edition](https://github.com/HackerO112/studentkit-pro-android) bundles the toolkit locally for offline use.
+
+<sub>I used Zite AI to build this app. The development notes below describe the process.</sub>
 
 ---
 
@@ -67,6 +56,8 @@ Installable as a Progressive Web App so it feels like a native student toolkit o
 
 ---
 
+<a name="guide-1"></a>
+
 ## 🧰 ~40 Tools, grouped by category
 
 | PDF & Documents | Study & Semester | Images | Code & Text | Practical / Lab |
@@ -100,11 +91,15 @@ Installable as a Progressive Web App so it feels like a native student toolkit o
 
 ---
 
+<a name="guide-3"></a>
+
 ## 🤖 How it was built
 
 This project was **completely created with the help of Zite AI (vibe coding)** — from scaffold to running app — and integrates the **YouTube API** and **Gemini API**. It was built by describing what the student toolkit should do and letting Zite AI generate the structure, components, and tool logic, then refining it into the live app at https://student-kit-proplus.zite.so/.
 
 ---
+
+<a name="guide-2"></a>
 
 ## 🛠️ Run it locally
 
@@ -123,8 +118,6 @@ yarn preview
 ```
 
 Requires **Node.js** and **Yarn**.
-
----
 
 ---
 
