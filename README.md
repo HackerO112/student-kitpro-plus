@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="StudentKit Pro+ — One place for coursework." />
 
-[**Launch the toolkit ↗**](https://student-kit-proplus.zite.so/)　·　[Tool index](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
+[Visual tour](#tour)　·　[**Launch the toolkit ↗**](https://student-kit-proplus.zite.so/)　·　[Tool index](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
 
 # StudentKit Pro+
 
@@ -12,6 +12,24 @@ Choose a tool by task. Work with text or code, prepare a practical file, then us
 <sub>I used Zite AI to build this app. The development notes below describe the process.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Find a tool for a deadline
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="StudentKit home page with a search field, categories and pinned tools." /></a>
+
+<sub>Local captures of the web home component with test routing.</sub>
+
+1. Enter `PDF` in search to narrow the list.
+2. Select a matching tool, such as Merge PDF.
+3. In the full app, add the source documents, review their order and export the result.
+
+### Search results
+
+<a href=".github/after.jpg"><img src=".github/after.jpg" width="100%" alt="The same screen filtered to PDF tools." /></a>
+
+The same screen filtered to PDF tools.
 
 ## 🚀 What is it?
 
